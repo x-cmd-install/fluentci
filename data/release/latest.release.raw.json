@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 31722935,
       "digest": "sha256:59f102e46a13f816061d2db152af1f041084f1112f48726895b5bb50b4bb9abc",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-23T06:41:17Z",
       "updated_at": "2026-11-23T06:41:18Z",
       "browser_download_url": "https://github.com/fluentci-io/fluentci/releases/download/v0.17.9/fluentci_v0.17.9_x86_64-unknown-linux-musl.tar.gz"

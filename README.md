@@ -14,14 +14,14 @@ x install fluentci
 
 ## Code insight
 
-Total: **234,591** lines of code across **1216** files in the top 5 languages.
+Total: **234,839** lines of code across **1216** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 164,973 | 9,013 | 17,555 | 826 |
+| Rust | 165,120 | 9,016 | 17,563 | 826 |
 | Json | 21,202 | 0 | 2 | 75 |
 | Tsx | 13,592 | 12 | 182 | 119 |
-| JavaScript | 11,444 | 233 | 335 | 84 |
+| JavaScript | 11,470 | 235 | 336 | 84 |
 | TypeScript | 7,400 | 39 | 193 | 112 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **234,591** lines of code across **1216** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.17.9` (2026-11-23)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-12-07
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 127 · **Forks**: 6 · **Open issues**: 4 · **Contributors**: 2
+- **Stars**: 127 · **Forks**: 6 · **Open issues**: 4 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 70 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 1 · **Commits**: 829
+- **Releases**: 83 · **Merged PRs**: 73 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 1 · **Commits**: 838
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 8 | 0 | 0 | 0 | 0 | 109 |
-| last60d | 2026-10-08 | 10 | 4 | 0 | 0 | 0 | 299 |
-| 90d | 2026-09-08 | 10 | 4 | 0 | 0 | 0 | 299 |
-| last180d | 2026-06-10 | 10 | 4 | 0 | 0 | 0 | 299 |
-| 360d | 2025-12-12 | 10 | 4 | 0 | 0 | 0 | 299 |
-| last720d | 2024-12-17 | 13 | 4 | 0 | 1 | 0 | 327 |
+| 30d | 2026-11-08 | 7 | 3 | 0 | 0 | 0 | 115 |
+| last60d | 2026-10-09 | 10 | 7 | 0 | 0 | 0 | 305 |
+| 90d | 2026-09-09 | 10 | 7 | 0 | 0 | 0 | 305 |
+| last180d | 2026-06-11 | 10 | 7 | 0 | 0 | 0 | 305 |
+| 360d | 2025-12-13 | 10 | 7 | 0 | 0 | 0 | 305 |
+| last720d | 2024-12-18 | 13 | 7 | 0 | 1 | 0 | 336 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for fluentci lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:19:42Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:16:09Z._

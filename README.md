@@ -48,12 +48,12 @@ Total: **234,839** lines of code across **1216** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 3 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-16 | 10 | 7 | 0 | 0 | 0 | 305 |
-| 90d | 2026-09-16 | 10 | 7 | 0 | 0 | 0 | 305 |
-| last180d | 2026-06-18 | 10 | 7 | 0 | 0 | 0 | 305 |
-| 360d | 2025-12-20 | 10 | 7 | 0 | 0 | 0 | 305 |
-| last720d | 2024-12-25 | 13 | 7 | 0 | 1 | 0 | 336 |
+| 30d | 2026-11-16 | 3 | 3 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-17 | 10 | 7 | 0 | 0 | 0 | 305 |
+| 90d | 2026-09-17 | 10 | 7 | 0 | 0 | 0 | 305 |
+| last180d | 2026-06-19 | 10 | 7 | 0 | 0 | 0 | 305 |
+| 360d | 2025-12-21 | 10 | 7 | 0 | 0 | 0 | 305 |
+| last720d | 2024-12-26 | 13 | 7 | 0 | 1 | 0 | 336 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for fluentci lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:34:49Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:15:06Z._

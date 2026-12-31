@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 28099924,
       "digest": "sha256:683153b85cd66603092c9874dc8ef37ba6614073236b919bd62bb3247523eeaa",
-      "download_count": 385,
+      "download_count": 408,
       "created_at": "2026-11-23T06:47:38Z",
       "updated_at": "2026-11-23T06:47:40Z",
       "browser_download_url": "https://github.com/fluentci-io/fluentci/releases/download/v0.17.9/fluentci_v0.17.9_aarch64-apple-darwin.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 111,
       "digest": "sha256:1b279ed2f18e41954ac257a2b980c3c96501bf9d2c20b6f2d7b4ee24ee9e95a2",
-      "download_count": 380,
+      "download_count": 403,
       "created_at": "2026-11-23T06:47:38Z",
       "updated_at": "2026-11-23T06:47:38Z",
       "browser_download_url": "https://github.com/fluentci-io/fluentci/releases/download/v0.17.9/fluentci_v0.17.9_aarch64-apple-darwin.tar.gz.sha256"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 29020577,
       "digest": "sha256:c5c6571565cf7c0ec604bf68e96be696ef8018baf3edc01a19a40aaa0f2cc552",
-      "download_count": 340,
+      "download_count": 363,
       "created_at": "2026-11-23T06:42:43Z",
       "updated_at": "2026-11-23T06:42:45Z",
       "browser_download_url": "https://github.com/fluentci-io/fluentci/releases/download/v0.17.9/fluentci_v0.17.9_aarch64-unknown-linux-gnu.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 116,
       "digest": "sha256:a946776722ebae0fe453b655446a07d8ac164716ef5ce5a3fff2d1b92b67ade4",
-      "download_count": 340,
+      "download_count": 363,
       "created_at": "2026-11-23T06:42:43Z",
       "updated_at": "2026-11-23T06:42:43Z",
       "browser_download_url": "https://github.com/fluentci-io/fluentci/releases/download/v0.17.9/fluentci_v0.17.9_aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 30335469,
       "digest": "sha256:078758eb9b5cce5e4138975b876bd13541fd8f52d582d62b36da2cbce7c5b70c",
-      "download_count": 23,
+      "download_count": 25,
       "created_at": "2026-11-23T06:44:29Z",
       "updated_at": "2026-11-23T06:44:30Z",
       "browser_download_url": "https://github.com/fluentci-io/fluentci/releases/download/v0.17.9/fluentci_v0.17.9_x86_64-apple-darwin.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:7af1d7feb4544a00881318edf0185ba78448979859329465c035c37b7c672555",
-      "download_count": 24,
+      "download_count": 26,
       "created_at": "2026-11-23T06:44:29Z",
       "updated_at": "2026-11-23T06:44:29Z",
       "browser_download_url": "https://github.com/fluentci-io/fluentci/releases/download/v0.17.9/fluentci_v0.17.9_x86_64-apple-darwin.tar.gz.sha256"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 31438038,
       "digest": "sha256:b1c499c2c787ed653efe1c8a483257c349b4824758c439f9a8439b989402b6f7",
-      "download_count": 2407,
+      "download_count": 2574,
       "created_at": "2026-11-23T06:48:08Z",
       "updated_at": "2026-11-23T06:48:10Z",
       "browser_download_url": "https://github.com/fluentci-io/fluentci/releases/download/v0.17.9/fluentci_v0.17.9_x86_64-unknown-linux-gnu.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": "sha256:ac248da83212d46f44069d9144fd85dc36b3111d233da5857ebbd85ff7eaa75c",
-      "download_count": 2406,
+      "download_count": 2573,
       "created_at": "2026-11-23T06:48:08Z",
       "updated_at": "2026-11-23T06:48:09Z",
       "browser_download_url": "https://github.com/fluentci-io/fluentci/releases/download/v0.17.9/fluentci_v0.17.9_x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 31722935,
       "digest": "sha256:59f102e46a13f816061d2db152af1f041084f1112f48726895b5bb50b4bb9abc",
-      "download_count": 45,
+      "download_count": 46,
       "created_at": "2026-11-23T06:41:17Z",
       "updated_at": "2026-11-23T06:41:18Z",
       "browser_download_url": "https://github.com/fluentci-io/fluentci/releases/download/v0.17.9/fluentci_v0.17.9_x86_64-unknown-linux-musl.tar.gz"
@@ -1263,5 +1263,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/fluentci-io/fluentci/tarball/v0.17.9",
   "zipball_url": "https://api.github.com/repos/fluentci-io/fluentci/zipball/v0.17.9",
-  "body": "FluentCI 0.17.9 adds built-in coordination for fresh VM runners, bearer-token authentication for API servers, and improvements to remote build caching and CI packaging.\n\n### Horizontally scalable VM runners\n\n- Use the same `fluentci` binary for the API, runner registration, and developer commands: `cluster serve`, `join`, `submit`, `runners`, `runs`, `inspect`, `cancel`, and `doctor`.\n- Run stateless Tokio/Axum API replicas behind one entry point, with configurable etcd or Consul shared state. Runner hosts can join at any time using outbound API connections, without exposing an inbound runner API or receiving state-backend credentials.\n- Boot a fresh bsdkrun Linux OCI VM for each job. Submit an image, HTTPS Git repository and revision, guest command, CPU/memory limits, timeout, and scheduling labels. Configure each runner's local concurrency with `--slots`.\n- Coordinate durable jobs through atomic claims, unique ownership tokens, heartbeats, and idempotent submission UUIDs. Inspect shared run status and bounded final logs; cancel queued or running work.\n- Remove VMs before publishing results, and retain local cleanup journals for recovery after interrupted runners. Expired claims are reported as lost rather than automatically retried.\n\nRunner images must contain `sh`, `git`, and the requested build tools. Include the Linux FluentCI binary to execute `fluentci run` inside a guest. This release does not provision runner hosts, distribute an individual DAG between machines, or provide live log streaming or artifact storage.\n\n### API authentication\n\n- `fluentci server` and `fluentci cluster serve` generate and display an OS-random 256-bit bearer token when no token is configured.\n- Set `FLUENTCI_SERVER_TOKEN` for the standalone API or `FLUENTCI_CLUSTER_TOKEN` for cluster APIs, runners, and developer commands. A configured token remains stable across restarts and can be shared by API replicas.\n- Protect API HTTP and WebSocket endpoints with constant-time bearer-token checks. Missing or invalid credentials receive HTTP 401; invalid configured secrets are rejected at startup.\n\n**Upgrade note:** standalone API clients now need `Authorization: Bearer <token>`. Configure a stable token for supervised servers and cluster API replicas; generated tokens change on restart. The separate local `fluentci studio` flow remains available for browser development.\n\n### Remote cache and registry\n\n- Add readable DID and handle cache URLs and canonical owner-DID namespaces while preserving legacy hash URL and token compatibility.\n- Provide an incremental DID-key migration helper that preserves source artifacts and token revocation markers. Self-hosted cache operators should follow the [migration guide](https://github.com/fluentci-io/fluentci/blob/v0.17.9/cache/README.md) when upgrading stored namespaces.\n- Add SQLite-backed cache key search and protocol usage charts; improve listing indexes, cached Nix output restoration, and direct CDN reads for public Nix and generic HTTP artifacts.\n- Improve upload handling with two-hour upload support, transient-failure retries, and draining of duplicate uploads before reporting success.\n- Restrict registry Jetstream persistence to FluentCI activity, improve author indexing, and preserve inactive-publisher data during cleanup.\n\nThe cache service and hosted API/UI are separate deployments from the CLI; their changes require updating those services.\n\n### SDKs, CI, and documentation\n\n- Correct PureScript metadata inspection for parenthesized record return types.\n- Integrate FluentCI caching into CLI, desktop, and Nix release workflows; improve signed Nix artifact publication and BSD/macOS build handling.\n- Add cluster setup and architecture documentation, complete cluster CLI argument help, and fix Markdown formatting and Mermaid sequence-diagram syntax.\n\n### Release builds\n\nPlatform binaries and desktop assets are built and uploaded by GitHub Actions after publication. The release workflows bootstrap with the previously published FluentCI v0.17.8.\n\n[Cluster setup](https://github.com/fluentci-io/fluentci/blob/v0.17.9/docs/cluster.md) · [Architecture diagrams](https://github.com/fluentci-io/fluentci/blob/v0.17.9/docs/cluster-architecture.md) · [Full changelog](https://github.com/fluentci-io/fluentci/compare/v0.17.8...v0.17.9)\n"
+  "body": "FluentCI 0.17.9 adds built-in coordination for fresh VM runners, bearer-token authentication for API servers, and improvements to remote build caching and CI packaging.\n\n### Horizontally scalable VM runners\n\n- Use the same `fluentci` binary for the API, runner registration, and developer commands: `cluster serve`, `join`, `submit`, `runners`, `runs`, `inspect`, `cancel`, and `doctor`.\n- Run stateless Tokio/Axum API replicas behind one entry point, with configurable etcd or Consul shared state. Runner hosts can join at any time using outbound API connections, without exposing an inbound runner API or receiving state-backend credentials.\n- Boot a fresh bsdkrun Linux OCI VM for each job. Submit an image, HTTPS Git repository and revision, guest command, CPU/memory limits, timeout, and scheduling labels. Configure each runner's local concurrency with `--slots`.\n- Coordinate durable jobs through atomic claims, unique ownership tokens, heartbeats, and idempotent submission UUIDs. Inspect shared run status and bounded final logs; cancel queued or running work.\n- Remove VMs before publishing results, and retain local cleanup journals for recovery after interrupted runners. Expired claims are reported as lost rather than automatically retried.\n\nRunner images must contain `sh`, `git`, and the requested build tools. Include the Linux FluentCI binary to execute `fluentci run` inside a guest. This release does not provision runner hosts, distribute an individual DAG between machines, or provide live log streaming or artifact storage.\n\n### API authentication\n\n- `fluentci server` and `fluentci cluster serve` generate and display an OS-random 256-bit bearer token when no token is configured.\n- Set `FLUENTCI_SERVER_TOKEN` for the standalone API or `FLUENTCI_CLUSTER_TOKEN` for cluster APIs, runners, and developer commands. A configured token remains stable across restarts and can be shared by API replicas.\n- Protect API HTTP and WebSocket endpoints with constant-time bearer-token checks. Missing or invalid credentials receive HTTP 401; invalid configured secrets are rejected at startup.\n\n**Upgrade note:** standalone API clients now need `Authorization: Bearer <token>`. Configure a stable token for supervised servers and cluster API replicas; generated tokens change on restart. The separate local `fluentci studio` flow remains available for browser development.\n\n### Remote cache and registry\n\n- Add readable DID and handle cache URLs and canonical owner-DID namespaces while preserving legacy hash URL and token compatibility.\n- Provide an incremental DID-key migration helper that preserves source artifacts and token revocation markers. Self-hosted cache operators should follow the [migration guide](https://github.com/fluentci-io/fluentci/blob/v0.17.9/cache/README.md) when upgrading stored namespaces.\n- Add SQLite-backed cache key search and protocol usage charts; improve listing indexes, cached Nix output restoration, and direct CDN reads for public Nix and generic HTTP artifacts.\n- Improve upload handling with two-hour upload support, transient-failure retries, and draining of duplicate uploads before reporting success.\n- Restrict registry Jetstream persistence to FluentCI activity, improve author indexing, and preserve inactive-publisher data during cleanup.\n\nThe cache service and hosted API/UI are separate deployments from the CLI; their changes require updating those services.\n\n### SDKs, CI, and documentation\n\n- Correct PureScript metadata inspection for parenthesized record return types.\n- Integrate FluentCI caching into CLI, desktop, and Nix release workflows; improve signed Nix artifact publication and BSD/macOS build handling.\n- Add cluster setup and architecture documentation, complete cluster CLI argument help, and fix Markdown formatting and Mermaid sequence-diagram syntax.\n\n### Release builds\n\nPlatform binaries and desktop assets are built and uploaded by GitHub Actions after publication. The release workflows bootstrap with the previously published FluentCI v0.17.8.\n\n[Cluster setup](https://github.com/fluentci-io/fluentci/blob/v0.17.9/docs/cluster.md) · [Architecture diagrams](https://github.com/fluentci-io/fluentci/blob/v0.17.9/docs/cluster-architecture.md) · [Full changelog](https://github.com/fluentci-io/fluentci/compare/v0.17.8...v0.17.9)\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/fluentci-io/fluentci/releases/455041744/reactions",
+    "total_count": 2,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 1,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 1,
+    "eyes": 0
+  }
 }
